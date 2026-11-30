@@ -1,0 +1,232 @@
+:root {
+    --verde: #566B44;
+    --blanco:  #e7eee2;
+    --verde-70: color-mix(in srgb, var(--verde) 70%, var(--blanco));
+    --verde-35: color-mix(in srgb, var(--verde) 35%, var(--blanco));
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1rem;
+    background-color: var(--verde);
+    border-bottom: 3px solid var(--blanco);
+    background: linear-gradient(to bottom, 
+      var(--verde) 20%,
+      var(--verde-70) 60%,
+      var(--verde-35) 90%,  
+      var(--blanco) 100%);
+    padding-top: 2rem;
+}
+
+.titulo {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.logo {
+    width: 150px;
+    height: auto;
+    border-radius: 10px;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.8rem;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+@media (min-width: 768px) {
+  header {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+  }
+}
+
+nav a {
+  color: var(--verde);
+  text-decoration: none;
+}
+
+body {
+    background-color: var(--blanco);
+    font-family: Inria Serif;
+    color: var(--verde);
+}
+
+p {
+  font-family: Neuton;
+}
+
+main{
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+section { margin: 2rem 0}
+
+footer {
+  padding: 1rem;
+  color: var(--blanco);
+  background-color: var(--verde);
+  background: linear-gradient(to top, var(--verde) 80%,var(--blanco));
+}
+
+img {
+    width: 300px;
+    max-width: 100%;
+}
+
+#quienes-somos {
+    background-color: #AEC09F;
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 20px;
+    box-sizing: border-box;
+    border-radius: 30px;
+    align-items: center;
+}
+
+#servicios h2 {
+  text-align: center;
+}
+
+#opiniones h2 {
+  text-align: center;
+}
+
+#opiniones .embedsocial-hashtag {
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+#opiniones .embedsocial-hashtag-iframe {
+  display: block;
+  width: 100% !important;
+  max-width: 100%;
+}
+
+#servicios ul {
+  
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px,1fr));
+  gap: 1.5rem;
+  list_style: none;
+  padding: 0;
+}
+
+#servicios li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  text-align: center;
+  color: var(--verde)
+}
+
+#servicios img {
+    width: 70px;
+    height: 70px;
+    background-color: var(--verde);
+    border-radius: 50%;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+#tours {
+    border-radius: 20px;
+    padding: 18px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+#tours h1 {
+  display: flex;
+  justify-content: center;
+}
+
+#servicios li:last-child {
+    grid-column: 1 / -1;
+    justify-self: center;
+}
+
+footer img {
+    width: 30px;
+    height: 30px;
+
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  gap: 5rem;
+
+}
+
+
+
+@media (min-width: 900px) {
+  #servicios ul {
+    grid-template-columns: repeat(5, 1fr);
+    
+  }
+  #servicios li:last-child {
+    grid-column: auto;
+  }
+}
+
+#carouselFamilyTravel .carousel-item {
+  height: clamp(15rem, 56.25vw, 35rem);
+}
+
+#carouselFamilyTravel .carousel-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#tours .accordion-item {
+  color: var(--verde);
+  background-color: transparent;
+  border: 2px solid var(--verde);
+  margin-bottom: 0.5rem;
+}
+
+#tours .accordion-button {
+  color: var(--blanco);
+  background-color: var(--verde);
+  font-weight: bold;
+}
+
+#tours .accordion-button:not(.collapsed) {
+  color: var(--blanco);
+  background-color: var(--verde);
+  box-shadow: none;
+}
+
+#tours .accordion-button:focus {
+  border-color: var(--blanco);
+  box-shadow: 0 0 0 0.2rem rgba(174, 192, 159, 0.35);
+}
+
+#tours .accordion-button::after {
+  filter: brightness(0) invert(1);
+}
+
+#tours .accordion-body ul {
+  margin-bottom: 0;
+  padding-left: 1.5rem;
+}
