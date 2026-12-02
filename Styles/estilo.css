@@ -89,7 +89,7 @@ h2 {
 
 h2::after {
   display: block;
-  width: 3rem;
+  width: 6rem;
   height: 3px;
   margin: 0.5rem auto 0;
   background-color: var(--terracota);
@@ -127,6 +127,11 @@ h2::after {
   background-color: var(--terracota-oscuro);
 }
 
+.btn-reserva:focus-visible {
+  outline: 3px solid var(--verde);
+  outline-offset: 3px;
+}
+
 #servicios ul {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
@@ -160,15 +165,13 @@ h2::after {
 #tours {
   display: flex;
   flex-direction: column;
-  padding: 18px;
-  box-sizing: border-box;
-  border-radius: 20px;
 }
 
 #tours .accordion-item {
   color: var(--verde);
   background-color: transparent;
   border: 2px solid var(--verde);
+  border-radius: 12px;
   margin-bottom: 0.5rem;
 }
 
@@ -176,9 +179,12 @@ h2::after {
   color: var(--blanco);
   background-color: var(--verde);
   font-weight: bold;
+  border-radius: 10px;
 }
 
 #tours .accordion-button:not(.collapsed) {
+  background-color: color-mix(in srgb, var(--verde) 80%, black);
+  border-radius: 10px 10px 0 0;
   box-shadow: none;
 }
 
@@ -192,9 +198,62 @@ h2::after {
   filter: brightness(0) invert(1);
 }
 
-#tours .accordion-body ul {
-  margin-bottom: 0;
-  padding-left: 1.5rem;
+#tours .tours-intro {
+  margin-bottom: 1.25rem;
+  text-align: center;
+}
+
+#tours .accordion-button .tours-cantidad {
+  margin-left: 0.6rem;
+  font-weight: 400;
+}
+
+#tours .accordion-body {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 1.25rem;
+}
+
+#tours .tour {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding-bottom: 1rem;
+  border: 1px solid color-mix(in srgb, var(--verde) 35%, var(--blanco));
+  border-radius: 12px;
+}
+
+#tours .tour > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  margin-bottom: 0.75rem;
+  border-radius: 11px 11px 0 0;
+}
+
+#tours .tour > :not(img) {
+  margin-inline: 1rem;
+}
+
+#tours .tour h4 {
+  margin-bottom: 0.4rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+#tours .tour p {
+  margin-bottom: 0.5rem;
+}
+
+#tours .tour p:last-of-type {
+  margin-bottom: 1rem;
+}
+
+#tours .tour .btn-reserva {
+  margin-top: auto;
+  text-align: center;
 }
 
 #opiniones .embedsocial-hashtag {
@@ -210,7 +269,7 @@ h2::after {
 }
 
 #opiniones .es-widget-branding img {
-  width: 300px;
+  width:  20px;
 }
 
 /* Carousel */
@@ -222,6 +281,25 @@ h2::after {
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+
+#carouselFamilyTravel .carousel-caption {
+  top: 1rem;
+  right: auto;
+  bottom: auto;
+  left: 1rem;
+  max-width: calc(100% - 2rem);
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  background-color: color-mix(in srgb, var(--verde) 60%, black);
+  color: var(--blanco);
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-align: left;
+}
+
+#carouselFamilyTravel .carousel-caption:empty {
+  display: none;
 }
 
 /* Footer */
